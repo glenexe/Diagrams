@@ -1,0 +1,1335 @@
+{
+  "title": "Daraja Connect Community Platform Use Cases",
+  "diagramX": -164.9375,
+  "diagramY": -5,
+  "elements": [
+    {
+      "tag": "Textbox",
+      "text": "# Daraja Connect — UML Use Case Diagram",
+      "fontSize": 20,
+      "hAlign": "center",
+      "id": "title",
+      "x": 204.9375,
+      "y": 15,
+      "width": 530.359375,
+      "height": 35
+    },
+    {
+      "tag": "Group",
+      "title": {
+        "text": "Daraja Connect — Community Features",
+        "fontSize": 16,
+        "hAlign": "center",
+        "width": "full",
+        "border": true
+      },
+      "bgColor": "#f7fafc",
+      "borderColor": "#2c5282",
+      "borderWidth": 0.75,
+      "id": "box1",
+      "x": 444.9375,
+      "y": 85,
+      "width": 1020,
+      "height": 1280
+    },
+    {
+      "tag": "Group",
+      "title": {
+        "text": "Authentication",
+        "fontSize": 13,
+        "width": "snug"
+      },
+      "bgColor": "#fffaf0",
+      "borderColor": "#dd9933",
+      "borderStyle": "dashed",
+      "id": "grp_auth",
+      "x": 474.9375,
+      "y": 155,
+      "width": 440,
+      "height": 260,
+      "containerId": "box1"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC01: Register account",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#fff5e6",
+      "id": "uc01",
+      "x": 504.9375,
+      "y": 200,
+      "width": 180,
+      "height": 60,
+      "containerId": "grp_auth"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC02: Log in / log out",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#fff5e6",
+      "id": "uc02",
+      "x": 704.9375,
+      "y": 200,
+      "width": 180,
+      "height": 60,
+      "containerId": "grp_auth"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC03: Update aviation profile",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#fff5e6",
+      "id": "uc03",
+      "x": 604.9375,
+      "y": 325,
+      "width": 200,
+      "height": 60,
+      "containerId": "grp_auth"
+    },
+    {
+      "tag": "Group",
+      "title": {
+        "text": "Networking Hub",
+        "fontSize": 13,
+        "width": "snug"
+      },
+      "bgColor": "#f0f7ff",
+      "borderColor": "#3182ce",
+      "borderStyle": "dashed",
+      "id": "grp_net",
+      "x": 934.9375,
+      "y": 155,
+      "width": 500,
+      "height": 390,
+      "containerId": "box1"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC04: Search member directory",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#e6f0ff",
+      "id": "uc04",
+      "x": 964.9375,
+      "y": 200,
+      "width": 200,
+      "height": 60,
+      "containerId": "grp_net"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC05: Filter by role / specialisation",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#e6f0ff",
+      "id": "uc05",
+      "x": 1194.9375,
+      "y": 200,
+      "width": 220,
+      "height": 60,
+      "containerId": "grp_net"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC06: Send connection request",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#e6f0ff",
+      "id": "uc06",
+      "x": 964.9375,
+      "y": 325,
+      "width": 200,
+      "height": 60,
+      "containerId": "grp_net"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC07: Accept / decline connection",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#e6f0ff",
+      "id": "uc07",
+      "x": 1194.9375,
+      "y": 325,
+      "width": 220,
+      "height": 60,
+      "containerId": "grp_net"
+    },
+    {
+      "tag": "Group",
+      "title": {
+        "text": "Mentorship Module",
+        "fontSize": 13,
+        "width": "snug"
+      },
+      "bgColor": "#f3f0ff",
+      "borderColor": "#805ad5",
+      "borderStyle": "dashed",
+      "id": "grp_ment",
+      "x": 474.9375,
+      "y": 465,
+      "width": 960,
+      "height": 290,
+      "containerId": "box1"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC08: View AI mentor recs",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#ebe6ff",
+      "id": "uc08",
+      "x": 504.9375,
+      "y": 515,
+      "width": 220,
+      "height": 60,
+      "containerId": "grp_ment"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC09: Send mentorship request",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#ebe6ff",
+      "id": "uc09",
+      "x": 764.9375,
+      "y": 515,
+      "width": 220,
+      "height": 60,
+      "containerId": "grp_ment"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC10: Accept / decline mentorship",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#ebe6ff",
+      "id": "uc10",
+      "x": 1024.9375,
+      "y": 515,
+      "width": 240,
+      "height": 60,
+      "containerId": "grp_ment"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC17: Vectorise user profile",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#e6fffa",
+      "borderColor": "#2c7a7b",
+      "id": "uc17",
+      "x": 504.9375,
+      "y": 645,
+      "width": 200,
+      "height": 60,
+      "containerId": "grp_ment"
+    },
+    {
+      "tag": "Relationship",
+      "from": "uc08",
+      "fromPort": "bottom",
+      "to": "uc17",
+      "toPort": "top",
+      "endArrowhead": "arrow",
+      "lineStyle": "dashed",
+      "label": "«include»",
+      "textSize": "small",
+      "color": "#2c7a7b",
+      "labelPlacement": {
+        "x": 4,
+        "y": 9.5
+      },
+      "id": "inc_8_17",
+      "x": 614.9375,
+      "y": 577,
+      "width": 10,
+      "height": 66,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          33
+        ],
+        [
+          -10,
+          33
+        ],
+        [
+          -10,
+          66
+        ]
+      ],
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC18: Compute cosine similarity",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#e6fffa",
+      "borderColor": "#2c7a7b",
+      "id": "uc18",
+      "x": 764.9375,
+      "y": 645,
+      "width": 220,
+      "height": 60,
+      "containerId": "grp_ment"
+    },
+    {
+      "tag": "Relationship",
+      "from": "uc17",
+      "fromPort": "right",
+      "to": "uc18",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "lineStyle": "dashed",
+      "label": "«include»",
+      "textSize": "small",
+      "color": "#2c7a7b",
+      "labelPlacement": {
+        "x": 2.5,
+        "y": -20
+      },
+      "id": "inc_17_18",
+      "x": 706.38691176471,
+      "y": 669,
+      "width": 57.10117647057996,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          57.10117647057996,
+          0
+        ]
+      ],
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC19: Return ranked mentor list",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#e6fffa",
+      "borderColor": "#2c7a7b",
+      "id": "uc19",
+      "x": 1024.9375,
+      "y": 645,
+      "width": 220,
+      "height": 60,
+      "containerId": "grp_ment"
+    },
+    {
+      "tag": "Relationship",
+      "from": "uc18",
+      "fromPort": "right",
+      "to": "uc19",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "lineStyle": "dashed",
+      "label": "«include»",
+      "textSize": "small",
+      "color": "#2c7a7b",
+      "labelPlacement": {
+        "x": -7.5,
+        "y": -20
+      },
+      "id": "inc_18_19",
+      "x": 986.38691176471,
+      "y": 669,
+      "width": 37.10117647057996,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          37.10117647057996,
+          0
+        ]
+      ],
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Group",
+      "title": {
+        "text": "Knowledge Repository",
+        "fontSize": 13,
+        "width": "snug"
+      },
+      "bgColor": "#fff0f5",
+      "borderColor": "#d53f8c",
+      "borderStyle": "dashed",
+      "id": "grp_knw",
+      "x": 474.9375,
+      "y": 795,
+      "width": 440,
+      "height": 260,
+      "containerId": "box1"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC11: Search knowledge base",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#ffe6f0",
+      "id": "uc11",
+      "x": 504.9375,
+      "y": 840,
+      "width": 200,
+      "height": 60,
+      "containerId": "grp_knw"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC12: View article",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#ffe6f0",
+      "id": "uc12",
+      "x": 724.9375,
+      "y": 840,
+      "width": 180,
+      "height": 60,
+      "containerId": "grp_knw"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC16: Submit knowledge article",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#ffe6f0",
+      "id": "uc16",
+      "x": 584.9375,
+      "y": 965,
+      "width": 220,
+      "height": 60,
+      "containerId": "grp_knw"
+    },
+    {
+      "tag": "Group",
+      "title": {
+        "text": "Events & Updates",
+        "fontSize": 13,
+        "width": "snug"
+      },
+      "bgColor": "#f0fff4",
+      "borderColor": "#38a169",
+      "borderStyle": "dashed",
+      "id": "grp_evt",
+      "x": 934.9375,
+      "y": 795,
+      "width": 500,
+      "height": 260,
+      "containerId": "box1"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC13: View events calendar",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#e6ffed",
+      "id": "uc13",
+      "x": 964.9375,
+      "y": 840,
+      "width": 200,
+      "height": 60,
+      "containerId": "grp_evt"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC14: RSVP to event",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#e6ffed",
+      "id": "uc14",
+      "x": 1194.9375,
+      "y": 840,
+      "width": 200,
+      "height": 60,
+      "containerId": "grp_evt"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC15: View updates feed",
+          "fontSize": 12
+        }
+      ],
+      "bgColor": "#e6ffed",
+      "id": "uc15",
+      "x": 1064.9375,
+      "y": 965,
+      "width": 240,
+      "height": 60,
+      "containerId": "grp_evt"
+    },
+    {
+      "tag": "Group",
+      "title": {
+        "text": "Daraja Connect — Administration",
+        "fontSize": 16,
+        "hAlign": "center",
+        "width": "full",
+        "border": true
+      },
+      "bgColor": "#fff5f5",
+      "borderColor": "#c53030",
+      "borderWidth": 0.75,
+      "id": "box2",
+      "x": 1504.9375,
+      "y": 40,
+      "width": 420,
+      "height": 1325
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC20: Approve / reject registrations",
+          "fontSize": 13
+        }
+      ],
+      "bgColor": "#fed7d7",
+      "id": "uc20",
+      "x": 1554.9375,
+      "y": 225,
+      "width": 320,
+      "height": 70,
+      "containerId": "box2"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC21: Moderate knowledge articles",
+          "fontSize": 13
+        }
+      ],
+      "bgColor": "#fed7d7",
+      "id": "uc21",
+      "x": 1554.9375,
+      "y": 445,
+      "width": 320,
+      "height": 70,
+      "containerId": "box2"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC22: Publish organisational update",
+          "fontSize": 13
+        }
+      ],
+      "bgColor": "#fed7d7",
+      "id": "uc22",
+      "x": 1554.9375,
+      "y": 665,
+      "width": 320,
+      "height": 70,
+      "containerId": "box2"
+    },
+    {
+      "tag": "Shape",
+      "shape": "oval",
+      "texts": [
+        {
+          "text": "UC23: Create / manage events",
+          "fontSize": 13
+        }
+      ],
+      "bgColor": "#fed7d7",
+      "id": "uc23",
+      "x": 1554.9375,
+      "y": 885,
+      "width": 320,
+      "height": 70,
+      "containerId": "box2"
+    },
+    {
+      "tag": "Icon",
+      "icon": "user-check",
+      "texts": [
+        {
+          "text": "Community Member",
+          "fontSize": 13
+        },
+        {
+          "text": "«abstract»",
+          "fontSize": 10,
+          "color": "gray"
+        }
+      ],
+      "id": "actor_cm",
+      "x": 44.9375,
+      "y": 475,
+      "width": 60,
+      "height": 60
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_cm",
+      "to": "grp_auth",
+      "endArrowhead": "arrow",
+      "id": "cm_uc01",
+      "x": 104.9375,
+      "y": 493,
+      "width": 370,
+      "height": 210,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          50,
+          0
+        ],
+        [
+          50,
+          -210
+        ],
+        [
+          370,
+          -210
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_cm",
+      "to": "grp_net",
+      "endArrowhead": "arrow",
+      "label": "Text",
+      "labelPlacement": {
+        "x": 538.5,
+        "y": -88
+      },
+      "id": "cm_uc04",
+      "x": 106.9375,
+      "y": 505,
+      "width": 828,
+      "height": 157,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          284,
+          0
+        ],
+        [
+          284,
+          -80
+        ],
+        [
+          818,
+          -80
+        ],
+        [
+          818,
+          -157
+        ],
+        [
+          828,
+          -157
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_cm",
+      "fromPort": "right",
+      "to": "uc08",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "label": "",
+      "labelPlacement": {
+        "x": 113.5,
+        "y": 16
+      },
+      "id": "cm_uc08",
+      "x": 104.9375,
+      "y": 497,
+      "width": 398,
+      "height": 48,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          208,
+          0
+        ],
+        [
+          208,
+          48
+        ],
+        [
+          398,
+          48
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_cm",
+      "fromPort": "right",
+      "to": "uc09",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "id": "cm_uc09",
+      "x": 104.9375,
+      "y": 501,
+      "width": 658,
+      "height": 98.5,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          220,
+          0
+        ],
+        [
+          220,
+          -54.5
+        ],
+        [
+          640,
+          -54.5
+        ],
+        [
+          640,
+          44
+        ],
+        [
+          658,
+          44
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_cm",
+      "fromPort": "right",
+      "to": "uc10",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "id": "cm_uc10",
+      "x": 104.9375,
+      "y": 509,
+      "width": 918,
+      "height": 110,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          193,
+          0
+        ],
+        [
+          193,
+          110
+        ],
+        [
+          900,
+          110
+        ],
+        [
+          900,
+          36
+        ],
+        [
+          918,
+          36
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_cm",
+      "fromPort": "right",
+      "to": "uc11",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "id": "cm_uc11",
+      "x": 104.9375,
+      "y": 517,
+      "width": 398,
+      "height": 353,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          31.5,
+          0
+        ],
+        [
+          31.5,
+          353
+        ],
+        [
+          398,
+          353
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_cm",
+      "fromPort": "right",
+      "to": "uc12",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "id": "cm_uc12",
+      "x": 104.9375,
+      "y": 513,
+      "width": 618,
+      "height": 434.5,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          434.5
+        ],
+        [
+          610,
+          434.5
+        ],
+        [
+          610,
+          357
+        ],
+        [
+          618,
+          357
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_cm",
+      "to": "grp_evt",
+      "endArrowhead": "arrow",
+      "id": "cm_uc13",
+      "x": 104.9375,
+      "y": 505,
+      "width": 830,
+      "height": 418,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          20,
+          418
+        ],
+        [
+          830,
+          418
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Icon",
+      "icon": "user-cog",
+      "texts": [
+        {
+          "text": "System Administrator",
+          "fontSize": 13
+        }
+      ],
+      "id": "actor_admin",
+      "x": 1984.9375,
+      "y": 545,
+      "width": 60,
+      "height": 60
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_admin",
+      "to": "box2",
+      "endArrowhead": "arrow",
+      "id": "adm_uc20",
+      "x": 1984.9375,
+      "y": 575,
+      "width": 60,
+      "height": 150,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -30,
+          0
+        ],
+        [
+          -30,
+          150
+        ],
+        [
+          -60,
+          150
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Icon",
+      "icon": "user",
+      "texts": [
+        {
+          "text": "Pride Centre Alumni",
+          "fontSize": 12
+        }
+      ],
+      "id": "actor_alum",
+      "x": 38.9375,
+      "y": 79,
+      "width": 60,
+      "height": 60
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_alum",
+      "fromPort": "bottom",
+      "to": "actor_cm",
+      "toPort": "top",
+      "endArrowhead": "triangle",
+      "label": "«extends»",
+      "textSize": "small",
+      "labelPlacement": {
+        "x": -30.5,
+        "y": 151.28125
+      },
+      "id": "gen1",
+      "x": 68.9375,
+      "y": 157.4375,
+      "width": 0,
+      "height": 317.5625,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          317.5625
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Icon",
+      "icon": "user",
+      "texts": [
+        {
+          "text": "Former Employee",
+          "fontSize": 12
+        }
+      ],
+      "id": "actor_former",
+      "x": 204.9375,
+      "y": 79,
+      "width": 60,
+      "height": 60
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_former",
+      "fromPort": "bottom",
+      "to": "actor_cm",
+      "toPort": "top",
+      "endArrowhead": "triangle",
+      "id": "gen2",
+      "x": 234.9375,
+      "y": 141,
+      "width": 154,
+      "height": 334,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          34.4375
+        ],
+        [
+          -120,
+          34.4375
+        ],
+        [
+          -120,
+          326
+        ],
+        [
+          -154,
+          326
+        ],
+        [
+          -154,
+          334
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Icon",
+      "icon": "user",
+      "texts": [
+        {
+          "text": "Current Staff Member",
+          "fontSize": 12
+        }
+      ],
+      "id": "actor_staff",
+      "x": 38.9375,
+      "y": 965,
+      "width": 60,
+      "height": 60
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_staff",
+      "fromPort": "top",
+      "to": "actor_cm",
+      "toPort": "bottom",
+      "endArrowhead": "triangle",
+      "id": "gen3",
+      "x": 68.9375,
+      "y": 965,
+      "width": 6,
+      "height": 396.984375,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -370
+        ],
+        [
+          6,
+          -370
+        ],
+        [
+          6,
+          -396.984375
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_staff",
+      "fromPort": "right",
+      "to": "uc16",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "id": "staff_uc16",
+      "x": 98.9375,
+      "y": 995,
+      "width": 484,
+      "height": 0,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          484,
+          0
+        ]
+      ],
+      "lineStyle": "solid",
+      "color": "#1c1c1c",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Shape",
+      "shape": "rectangle",
+      "texts": [
+        {
+          "text": "«system»",
+          "fontSize": 11,
+          "color": "gray"
+        },
+        {
+          "text": "Python ML Service",
+          "fontSize": 13
+        }
+      ],
+      "bgColor": "#e6fffa",
+      "borderColor": "#2c7a7b",
+      "id": "actor_ml",
+      "x": 186.9375,
+      "y": 669,
+      "width": 160,
+      "height": 70
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_ml",
+      "fromPort": "right",
+      "to": "uc17",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "color": "#2c7a7b",
+      "id": "ml_uc17",
+      "x": 346.9375,
+      "y": 692,
+      "width": 156,
+      "height": 17,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          0
+        ],
+        [
+          20,
+          -17
+        ],
+        [
+          156,
+          -17
+        ]
+      ],
+      "lineStyle": "solid",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_ml",
+      "fromPort": "right",
+      "to": "uc18",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "color": "#2c7a7b",
+      "id": "ml_uc18",
+      "x": 346.9375,
+      "y": 704,
+      "width": 416.55058823529,
+      "height": 53,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          140,
+          0
+        ],
+        [
+          140,
+          30
+        ],
+        [
+          400,
+          30
+        ],
+        [
+          400,
+          -23
+        ],
+        [
+          416.55058823529,
+          -23
+        ]
+      ],
+      "lineStyle": "solid",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Relationship",
+      "from": "actor_ml",
+      "fromPort": "right",
+      "to": "uc19",
+      "toPort": "left",
+      "endArrowhead": "arrow",
+      "color": "#2c7a7b",
+      "id": "ml_uc19",
+      "x": 346.9375,
+      "y": 716,
+      "width": 676.55058823529,
+      "height": 35,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          660,
+          0
+        ],
+        [
+          660,
+          -35
+        ],
+        [
+          676.55058823529,
+          -35
+        ]
+      ],
+      "lineStyle": "solid",
+      "lineWidth": 0.75
+    },
+    {
+      "tag": "Textbox",
+      "text": "**Legend:**  ──▶ association   ┄┄▶ «include»   ──▷ generalisation",
+      "fontSize": 12,
+      "hAlign": "center",
+      "color": "gray",
+      "id": "legend",
+      "x": 444.9375,
+      "y": 1385,
+      "width": 324.6015625,
+      "height": 13.4375
+    }
+  ]
+}
